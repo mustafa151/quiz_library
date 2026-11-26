@@ -16,14 +16,14 @@
       "image": null
     },
     {
-      "source_id": "submission_1795038687261_65103251",
-      "name": "2مسابقة دينية",
+      "source_id": "youth_iq_quiz_001",
+      "name": "مسابقة اختبار الذكاء للشباب واليافعين (15 - 25 سنة)",
       "author_name": "التطبيق",
-      "description": "",
-      "category": "معلومات عامة",
+      "description": "مسابقة تحليلية لقياس قدرات التفكير المنطقي، الأنماط المتقدمة، الحساب الذهني والاحتمالات، والتناظر اللفظي للفئة العمرية من 15 إلى 25 سنة.",
+      "category": "اختبار ذكاء",
       "version": 1,
-      "question_count": 2,
-      "file": "quizzes/submission_1795038687261_65103251.json",
+      "question_count": 50,
+      "file": "quizzes/youth_iq_quiz_001.json",
       "image": null
     },
     {
