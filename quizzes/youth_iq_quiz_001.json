@@ -1,5 +1,5 @@
 {
-  "schema_version": youth_iq_quiz_001,
+  "schema_version": 1,
   "quiz": {
     "source_id": "youth_iq_quiz_001",
     "version": 1,
